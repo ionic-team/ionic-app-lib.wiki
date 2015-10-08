@@ -8,8 +8,9 @@
 
 * merge changes to develop
 * Update CLI to ionic-app-lib version, example: `0.3.6-beta.0`
-* Remove npm-shrinkwrap.json (`rm npm-shrinkwrap.json`)
 * bump version to beta, example: `1.3.7-beta.0`
+* Remove npm-shrinkwrap.json (`rm npm-shrinkwrap.json`)
+* `rm -fr node_modules`
 * run `npm install`
 * run `npm shrinkwrap`
 * publish ionic-cli beta to npm `npm publish --tag beta`
